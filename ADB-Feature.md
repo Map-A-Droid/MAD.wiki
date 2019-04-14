@@ -51,6 +51,7 @@ Default Port: 5037
 
 ## Installation: local Server with MAD
 
+Your local server do all the stuff - VPS only for DB and/or Frontend
 
 ![MAD_ADB-localServer](images/MAD_ADB-localServer.png)
 
@@ -58,6 +59,20 @@ Default Port: 5037
 
 `use_adb                                     # Use ADB for phonecontrol (Default: False)`
 
-`#adb_server_ip: xy.dyndns.org    # IP address of ADB server (Default: 127.0.0.1)`
+`#adb_server_ip:                 # IP address of ADB server (Default: 127.0.0.1)`
+
+`#adb_server_port:                      # Port of ADB server (Default: 5037)`
+
+## Installation: VPS with MAD
+
+Connecting the phones to your VPS. No local server os required.
+
+![MAD_ADB-VPS](images/MAD_ADB-VPS.png)
+
+**config.ini**
+
+`use_adb                                     # Use ADB for phonecontrol (Default: False)`
+
+`#adb_server_ip:                  # IP address of ADB server (Default: 127.0.0.1)`
 
 `#adb_server_port:                      # Port of ADB server (Default: 5037)`
