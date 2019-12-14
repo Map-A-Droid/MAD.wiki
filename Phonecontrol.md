@@ -40,4 +40,4 @@ You could interact with the phone by clicking (click on screen) or swiping (clic
 
 ## Statement of the author
 
-Use this tool for quit interaction with the phone. It´s not a full remote support tool. But better then using vnc or other non-free tools. Have fun with it!
+Use this tool for quick interaction with the phone. It´s not a full remote support tool. But better then using vnc or other non-free tools. Have fun with it!
